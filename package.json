@@ -1,0 +1,75 @@
+{
+  "name": "auto-api-docs",
+  "version": "1.0.0",
+  "description": "Auto-generate beautiful API documentation from your Express, FastAPI, or any REST API code. Zero config required.",
+  "main": "src/index.js",
+  "bin": {
+    "auto-api-docs": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest",
+    "cli": "node bin/cli.js"
+  },
+  "keywords": [
+    "api-documentation",
+    "openapi",
+    "swagger",
+    "api-docs",
+    "express",
+    "fastapi",
+    "rest-api",
+    "documentation-generator",
+    "auto-generate-docs",
+    "developer-tools",
+    "api-spec",
+    "swagger-ui",
+    "rest-api-documentation",
+    "auto-docs",
+    "api-reference",
+    "developer-documentation",
+    "express-docs",
+    "fastapi-docs",
+    "nodejs",
+    "python",
+    "backend",
+    "api",
+    "rest",
+    "endpoints",
+    "openapi-generator",
+    "auto-api",
+    "documentation",
+    "developer-experience",
+    "dx",
+    "devtools",
+    "cli"
+  ],
+  "author": "Sudarshan P Jadhav",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sudarshanpjadhav/auto-api-docs"
+  },
+  "bugs": {
+    "url": "https://github.com/sudarshanpjadhav/auto-api-docs/issues"
+  },
+  "homepage": "https://github.com/sudarshanpjadhav/auto-api-docs#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "peerDependencies": {
+    "express": "^4.0.0",
+    "fastapi": "*"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.2.0",
+    "glob": "^10.3.10",
+    "js-yaml": "^4.1.0",
+    "swagger-ui-dist": "^5.11.0"
+  }
+}
